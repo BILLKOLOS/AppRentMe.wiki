@@ -1,0 +1,2 @@
+Welcome to the AppRentMe wiki!
+At this stage, I am narrowing down the efforts and time needed by android app developers to design User Interfaces for their projects. The front end codes of AppRentMe are hereby made avail for general use and for conjuction with other design codes to meet a specific objective. The codes are haphazardly arranged since it isn't the actual project but the precursor to what will become a fully functional application software that will save lives. 
